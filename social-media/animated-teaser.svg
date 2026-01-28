@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="800" fill="url(#bg)"/>
+  
+  <!-- Animated circles -->
+  <circle cx="400" cy="400" r="300" fill="none" stroke="rgba(231,76,60,0.2)" stroke-width="2">
+    <animate attributeName="r" values="250;350;250" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="400" cy="400" r="200" fill="none" stroke="rgba(52,152,219,0.2)" stroke-width="2">
+    <animate attributeName="r" values="200;280;200" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Robot -->
+  <g transform="translate(250, 180)">
+    <!-- Body -->
+    <rect x="75" y="180" width="150" height="200" rx="25" fill="#e74c3c">
+      <animate attributeName="fill" values="#e74c3c;#3498db;#2ecc71;#9b59b6;#e74c3c" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    
+    <!-- Chest panel -->
+    <rect x="110" y="220" width="80" height="50" rx="10" fill="#2c3e50"/>
+    <rect x="120" y="235" width="60" height="20" rx="5" fill="#27ae60">
+      <animate attributeName="fill" values="#27ae60;#3498db;#f1c40f;#27ae60" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    
+    <!-- Head -->
+    <rect x="95" y="65" width="110" height="130" rx="20" fill="#c0392b">
+      <animate attributeName="fill" values="#c0392b;#2980b9;#27ae60;#8e44ad;#c0392b" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    
+    <!-- Eyes -->
+    <circle cx="125" cy="120" r="25" fill="#2c3e50"/>
+    <circle cx="175" cy="120" r="25" fill="#2c3e50"/>
+    
+    <!-- Eye glow -->
+    <circle cx="125" cy="120" r="12" fill="#3498db" filter="url(#glow)">
+      <animate attributeName="fill" values="#3498db;#e74c3c;#f1c40f;#3498db" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="12;14;12" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="175" cy="120" r="12" fill="#3498db" filter="url(#glow)">
+      <animate attributeName="fill" values="#3498db;#e74c3c;#f1c40f;#3498db" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="12;14;12" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Eye highlights -->
+    <circle cx="130" cy="115" r="4" fill="white" opacity="0.7"/>
+    <circle cx="180" cy="115" r="4" fill="white" opacity="0.7"/>
+    
+    <!-- Antenna -->
+    <rect x="140" y="15" width="20" height="60" rx="8" fill="#7f8c8d"/>
+    <circle cx="150" cy="10" r="15" fill="#e74c3c" filter="url(#glow)">
+      <animate attributeName="fill" values="#e74c3c;#f1c40f;#3498db;#e74c3c" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Arms -->
+    <g>
+      <rect x="25" y="200" width="50" height="120" rx="15" fill="#e74c3c">
+        <animate attributeName="fill" values="#e74c3c;#3498db;#2ecc71;#9b59b6;#e74c3c" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <animateTransform attributeName="transform" type="rotate" values="0 50 200;-15 50 200;0 50 200" dur="2s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="225" y="200" width="50" height="120" rx="15" fill="#e74c3c">
+        <animate attributeName="fill" values="#e74c3c;#3498db;#2ecc71;#9b59b6;#e74c3c" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <animateTransform attributeName="transform" type="rotate" values="0 250 200;15 250 200;0 250 200" dur="2s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Hands -->
+    <circle cx="50" cy="330" r="20" fill="#c0392b">
+      <animate attributeName="fill" values="#c0392b;#2980b9;#27ae60;#8e44ad;#c0392b" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="330" r="20" fill="#c0392b">
+      <animate attributeName="fill" values="#c0392b;#2980b9;#27ae60;#8e44ad;#c0392b" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Title -->
+  <text x="400" y="700" font-family="Arial Black, sans-serif" font-size="80" font-weight="900" fill="white" text-anchor="middle" filter="url(#glow)">CLAWD</text>
+  
+  <!-- Subtitle -->
+  <text x="400" y="760" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.7)" text-anchor="middle">1000 On-Chain Robots " 0.001 ETH</text>
+</svg>

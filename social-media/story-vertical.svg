@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="50%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="50%" style="stop-color:#ffd93d"/>
+      <stop offset="100%" style="stop-color:#6bcb77"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  </pattern>
+  <rect width="1080" height="1920" fill="url(#grid)"/>
+  
+  <circle cx="200" cy="300" r="300" fill="rgba(255,107,107,0.1)"/>
+  <circle cx="900" cy="1600" r="350" fill="rgba(107,203,119,0.1)"/>
+  
+  <text x="540" y="200" font-family="Arial Black, sans-serif" font-size="100" font-weight="900" fill="url(#textGrad)" text-anchor="middle" filter="url(#glow)">CLAWD</text>
+  <text x="540" y="280" font-family="Arial, sans-serif" font-size="36" fill="rgba(255,255,255,0.7)" text-anchor="middle">1000 On-Chain Robot NFTs</text>
+  
+  <g transform="translate(290, 350) scale(1.5)">
+    <rect x="75" y="120" width="150" height="180" rx="20" fill="#e74c3c"/>
+    <rect x="80" y="125" width="140" height="50" rx="10" fill="rgba(0,0,0,0.2)"/>
+    <rect x="95" y="55" width="110" height="110" rx="15" fill="#c0392b"/>
+    <circle cx="125" cy="100" r="20" fill="#2c3e50"/>
+    <circle cx="175" cy="100" r="20" fill="#2c3e50"/>
+    <circle cx="125" cy="100" r="10" fill="#3498db" filter="url(#glow)"/>
+    <circle cx="175" cy="100" r="10" fill="#3498db" filter="url(#glow)"/>
+    <circle cx="128" cy="97" r="3" fill="white" opacity="0.7"/>
+    <circle cx="178" cy="97" r="3" fill="white" opacity="0.7"/>
+    <rect x="140" y="25" width="20" height="40" rx="5" fill="#7f8c8d"/>
+    <circle cx="150" cy="18" r="12" fill="#e74c3c" filter="url(#glow)"/>
+    <rect x="35" y="140" width="40" height="100" rx="12" fill="#e74c3c"/>
+    <rect x="225" y="140" width="40" height="100" rx="12" fill="#e74c3c"/>
+    <circle cx="55" cy="250" r="18" fill="#c0392b"/>
+    <circle cx="245" cy="250" r="18" fill="#c0392b"/>
+    <rect x="110" y="160" width="80" height="45" rx="8" fill="#2c3e50"/>
+    <rect x="120" y="172" width="60" height="20" rx="4" fill="#27ae60"/>
+  </g>
+  
+  <g transform="translate(100, 1000)">
+    <rect x="0" y="0" width="880" height="500" rx="30" fill="rgba(255,255,255,0.05)"/>
+    
+    <text x="440" y="70" font-family="Arial Black, sans-serif" font-size="48" fill="white" text-anchor="middle">Features</text>
+    
+    <circle cx="80" cy="140" r="16" fill="#3498db"/>
+    <text x="130" y="150" font-family="Arial, sans-serif" font-size="32" fill="white">100% On-Chain SVG Art</text>
+    
+    <circle cx="80" cy="210" r="16" fill="#2ecc71"/>
+    <text x="130" y="220" font-family="Arial, sans-serif" font-size="32" fill="white">8 Unique Trait Categories</text>
+    
+    <circle cx="80" cy="280" r="16" fill="#f1c40f"/>
+    <text x="130" y="290" font-family="Arial, sans-serif" font-size="32" fill="white">Base Network - Low Fees</text>
+    
+    <circle cx="80" cy="350" r="16" fill="#e74c3c"/>
+    <text x="130" y="360" font-family="Arial, sans-serif" font-size="32" fill="white">Only 0.001 ETH to Mint</text>
+    
+    <circle cx="80" cy="420" r="16" fill="#9b59b6"/>
+    <text x="130" y="430" font-family="Arial, sans-serif" font-size="32" fill="white">Stored Forever on Blockchain</text>
+  </g>
+  
+  <rect x="190" y="1580" width="700" height="100" rx="50" fill="url(#textGrad)"/>
+  <text x="540" y="1648" font-family="Arial Black, sans-serif" font-size="42" fill="#0a0a0f" text-anchor="middle">MINT NOW</text>
+  
+  <text x="540" y="1760" font-family="Arial, sans-serif" font-size="32" fill="rgba(255,255,255,0.7)" text-anchor="middle">clawd-nft.vercel.app</text>
+  
+  <rect x="0" y="1880" width="1080" height="40" fill="url(#textGrad)" opacity="0.3"/>
+</svg>

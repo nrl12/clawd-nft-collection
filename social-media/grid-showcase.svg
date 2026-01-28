@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  
+  <!-- Grid of 9 robots (3x3) -->
+  
+  <!-- Row 1 -->
+  <!-- Robot 1 - Red -->
+  <g transform="translate(50, 50)">
+    <rect width="350" height="350" rx="20" fill="#2c3e50"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#e74c3c"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#c0392b"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#3498db"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#3498db"/>
+    <rect x="165" y="40" width="20" height="35" rx="5" fill="#7f8c8d"/><circle cx="175" cy="35" r="10" fill="#e74c3c"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#e74c3c"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#e74c3c"/>
+  </g>
+  
+  <!-- Robot 2 - Blue -->
+  <g transform="translate(425, 50)">
+    <rect width="350" height="350" rx="20" fill="#1a1a2e"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#3498db"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#2980b9"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#e74c3c"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#e74c3c"/>
+    <rect x="155" y="35" width="15" height="40" rx="5" fill="#7f8c8d"/><rect x="180" y="35" width="15" height="40" rx="5" fill="#7f8c8d"/>
+    <circle cx="162" cy="30" r="6" fill="#2ecc71"/><circle cx="187" cy="30" r="6" fill="#2ecc71"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#3498db"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#3498db"/>
+  </g>
+  
+  <!-- Robot 3 - Green -->
+  <g transform="translate(800, 50)">
+    <rect width="350" height="350" rx="20" fill="#0d1b2a"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#2ecc71"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#27ae60"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#f1c40f"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#f1c40f"/>
+    <rect x="170" y="30" width="10" height="45" rx="5" fill="#7f8c8d"/><circle cx="175" cy="25" r="12" fill="#9b59b6"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#2ecc71"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#2ecc71"/>
+  </g>
+  
+  <!-- Row 2 -->
+  <!-- Robot 4 - Purple -->
+  <g transform="translate(50, 425)">
+    <rect width="350" height="350" rx="20" fill="#1c2833"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#9b59b6"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#8e44ad"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#1abc9c"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#1abc9c"/>
+    <rect x="150" y="35" width="20" height="40" rx="5" fill="#7f8c8d"/><rect x="180" y="35" width="20" height="40" rx="5" fill="#7f8c8d"/>
+    <circle cx="160" cy="30" r="7" fill="#e74c3c"/><circle cx="190" cy="30" r="7" fill="#e74c3c"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#9b59b6"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#9b59b6"/>
+  </g>
+  
+  <!-- Robot 5 - Gold (Center) -->
+  <g transform="translate(425, 425)">
+    <rect width="350" height="350" rx="20" fill="#2c3e50"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#f39c12"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#d68910"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#2c3e50"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#2c3e50"/>
+    <rect x="165" y="25" width="20" height="50" rx="5" fill="#f1c40f"/><circle cx="175" cy="18" r="12" fill="#f1c40f"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#f39c12"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#f39c12"/>
+    <!-- Crown -->
+    <polygon points="145,60 155,40 165,55 175,30 185,55 195,40 205,60" fill="#f1c40f"/>
+  </g>
+  
+  <!-- Robot 6 - Teal -->
+  <g transform="translate(800, 425)">
+    <rect width="350" height="350" rx="20" fill="#1a1a2e"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#1abc9c"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#16a085"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#e74c3c"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#e74c3c"/>
+    <rect x="168" y="30" width="14" height="45" rx="5" fill="#7f8c8d"/><circle cx="175" cy="22" r="10" fill="#3498db"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#1abc9c"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#1abc9c"/>
+  </g>
+  
+  <!-- Row 3 -->
+  <!-- Robot 7 - Orange -->
+  <g transform="translate(50, 800)">
+    <rect width="350" height="350" rx="20" fill="#212f3d"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#e67e22"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#d35400"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#2ecc71"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#2ecc71"/>
+    <rect x="160" y="30" width="30" height="45" rx="8" fill="#7f8c8d"/><circle cx="175" cy="22" r="14" fill="#e74c3c"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#e67e22"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#e67e22"/>
+  </g>
+  
+  <!-- Robot 8 - Pink -->
+  <g transform="translate(425, 800)">
+    <rect width="350" height="350" rx="20" fill="#1a1a2e"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#e91e8c"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#c0176c"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#f1c40f"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#f1c40f"/>
+    <rect x="155" y="30" width="40" height="8" rx="4" fill="#7f8c8d"/>
+    <circle cx="150" cy="34" r="8" fill="#9b59b6"/><circle cx="200" cy="34" r="8" fill="#9b59b6"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#e91e8c"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#e91e8c"/>
+  </g>
+  
+  <!-- Robot 9 - Silver -->
+  <g transform="translate(800, 800)">
+    <rect width="350" height="350" rx="20" fill="#17202a"/>
+    <rect x="100" y="130" width="150" height="180" rx="20" fill="#95a5a6"/>
+    <rect x="120" y="65" width="110" height="110" rx="15" fill="#7f8c8d"/>
+    <circle cx="150" cy="110" r="18" fill="#1a1a2e"/><circle cx="150" cy="110" r="8" fill="#3498db"/>
+    <circle cx="200" cy="110" r="18" fill="#1a1a2e"/><circle cx="200" cy="110" r="8" fill="#3498db"/>
+    <rect x="165" y="25" width="20" height="50" rx="5" fill="#bdc3c7"/><circle cx="175" cy="18" r="10" fill="#ecf0f1"/>
+    <rect x="60" y="150" width="40" height="90" rx="12" fill="#95a5a6"/>
+    <rect x="250" y="150" width="40" height="90" rx="12" fill="#95a5a6"/>
+    <!-- Visor -->
+    <rect x="135" y="95" width="80" height="35" rx="5" fill="rgba(52,152,219,0.5)"/>
+  </g>
+  
+  <!-- Overlay text -->
+  <rect x="0" y="520" width="1200" height="160" fill="rgba(0,0,0,0.7)"/>
+  <text x="600" y="590" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="white" text-anchor="middle">CLAWD</text>
+  <text x="600" y="650" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.8)" text-anchor="middle">1000 Unique On-Chain Robots " Base Network</text>
+</svg>

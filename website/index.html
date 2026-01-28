@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLAWD - On-Chain Robot NFTs on Base</title>
+    <meta name="description" content="1,000 unique on-chain robot NFTs. 100% stored on Base blockchain.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-effects">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">CLAWD</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="https://basescan.org/address/0x44c02B70110Aff06375c0661cc0cA6421dAeF610" target="_blank">Contract</a>
+            </div>
+            
+            <div class="nav-wallet">
+                <div id="networkBadge" class="network-badge hidden">
+                    <span class="network-dot"></span>
+                    <span class="network-name">Base</span>
+                </div>
+                <button id="connectBtn" class="wallet-btn">
+                    <span class="wallet-btn-text">Connect Wallet</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Live on Base Mainnet
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Collect Your</span>
+                    <span class="title-highlight">CLAWD</span>
+                    <span class="title-line">Robot</span>
+                </h1>
+                
+                <p class="hero-description">
+                    1,000 unique robots with <strong>100% on-chain</strong> SVG artwork. 
+                    No IPFS, no external storage. Your CLAWD lives forever on the blockchain.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <span class="stat-number" id="totalMinted">
+                            <span class="stat-loader"></span>
+                        </span>
+                        <span class="stat-label">Minted</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-card">
+                        <span class="stat-number">1,000</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-card">
+                        <span class="stat-number">0.001</span>
+                        <span class="stat-label">ETH</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-mint">
+                <div class="mint-card">
+                    <!-- Mystery Box Preview -->
+                    <div class="mint-preview">
+                        <div class="mystery-box">
+                            <div class="mystery-robot">
+                                <div class="mystery-icon">?</div>
+                                <div class="mystery-glow"></div>
+                            </div>
+                            <div class="mystery-particles">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mint-info">
+                        <h3>Mystery CLAWD</h3>
+                        <p>Each mint reveals a unique robot with random traits!</p>
+                    </div>
+
+                    <div class="mint-controls">
+                        <div class="quantity-control">
+                            <button class="qty-btn" id="decreaseQty" aria-label="Decrease quantity">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <path d="M5 12h14"/>
+                                </svg>
+                            </button>
+                            <div class="qty-display">
+                                <span id="quantity">1</span>
+                            </div>
+                            <button class="qty-btn" id="increaseQty" aria-label="Increase quantity">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <div class="price-display">
+                            <span class="price-label">Total</span>
+                            <span class="price-value"><span id="totalPrice">0.001</span> ETH</span>
+                        </div>
+                    </div>
+
+                    <button id="mintBtn" class="mint-btn">
+                        <span class="mint-btn-text">Connect Wallet to Mint</span>
+                        <span class="mint-btn-loader hidden">
+                            <span class="btn-spinner"></span>
+                            Processing...
+                        </span>
+                    </button>
+
+                    <div id="statusMessage" class="status-message hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <h2 class="section-title">Why CLAWD?</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                        </svg>
+                    </div>
+                    <h3>100% On-Chain</h3>
+                    <p>SVG artwork generated and stored directly on Base blockchain. No IPFS or external dependencies.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+                        </svg>
+                    </div>
+                    <h3>Surprise Reveal</h3>
+                    <p>Each mint is a mystery! Discover your unique robot traits after minting.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Low Cost</h3>
+                    <p>Built on Base for minimal gas fees. Mint your robot for just 0.001 ETH.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                        </svg>
+                    </div>
+                    <h3>Verified Contract</h3>
+                    <p>Open source and verified on Basescan. Transparent, secure, and trustless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Traits Section -->
+    <section class="traits" id="traits">
+        <div class="section-container">
+            <h2 class="section-title">Possible Traits</h2>
+            <p class="section-subtitle">8 trait categories with millions of combinations</p>
+            
+            <div class="traits-grid">
+                <div class="trait-category">
+                    <span class="trait-emoji">🎨</span>
+                    <h4>Body Colors</h4>
+                    <p>8 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">👀</span>
+                    <h4>Eye Colors</h4>
+                    <p>8 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">😊</span>
+                    <h4>Expressions</h4>
+                    <p>5 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">🌌</span>
+                    <h4>Backgrounds</h4>
+                    <p>8 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">📡</span>
+                    <h4>Antennas</h4>
+                    <p>5 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">💪</span>
+                    <h4>Arm Poses</h4>
+                    <p>6 variations</p>
+                </div>
+                <div class="trait-category">
+                    <span class="trait-emoji">👑</span>
+                    <h4>Accessories</h4>
+                    <p>7 variations</p>
+                </div>
+                <div class="trait-category special">
+                    <span class="trait-emoji">✨</span>
+                    <h4>Glow Effect</h4>
+                    <p>Rare!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-container">
+            <h2 class="section-title">Sample Gallery</h2>
+            <p class="section-subtitle">Some examples of what you might get</p>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Populated by JS -->
+            </div>
+            
+            <div class="gallery-loading" id="galleryLoading">
+                <div class="loader-ring"></div>
+                <span>Loading gallery...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">CLAWD</span>
+            </div>
+            
+            <div class="footer-links">
+                <a href="https://basescan.org/address/0x44c02B70110Aff06375c0661cc0cA6421dAeF610" target="_blank">Basescan</a>
+                <a href="https://opensea.io/collection/clawd-4" target="_blank">OpenSea</a>
+            </div>
+            
+            <p class="footer-copy">© 2025 CLAWD. All robots stored on-chain forever.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content success-modal">
+            <div class="success-animation">
+                <div class="success-robot" id="revealedRobot"></div>
+            </div>
+            <div class="success-icon">🎉</div>
+            <h3>Congratulations!</h3>
+            <p id="successMessage">You minted your CLAWD!</p>
+            <div class="revealed-traits" id="revealedTraits"></div>
+            <div class="success-actions">
+                <a id="viewOnOpenSea" href="#" target="_blank" class="btn-secondary">View on OpenSea</a>
+                <button id="closeSuccess" class="btn-primary">Mint More</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.9.0/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
